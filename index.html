@@ -1,1 +1,360 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.png"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="manifest" href="/manifest.json"/><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><title>Kamal | Portfolio</title><meta name="description" content="Self Developed personal website build with React.js"><meta itemprop="name" content="Kamal | Portfolio"><meta itemprop="description" content="Self Developed personal website build with React.js"><meta property="og:url" content="https://kamalakarrao.github.io"><meta property="og:type" content="website"><meta property="og:title" content="Kamal | Portfolio"><meta property="og:description" content="Self Developed personal website build with React.js"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Kamal | Portfolio"><meta name="twitter:description" content="Self Developed personal website build with React.js"><script defer="defer" src="/static/js/main.073f469c.js"></script><link href="/static/css/main.de4e157c.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamalakar Rao</title>
+  <meta name="description" content="Kamalakar Rao, software engineer. A timeline of what I've built with AI since 2020.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="container bar__inner">
+      <a class="wordmark" href="#main" aria-label="Kamalakar Rao, home">Kamal</a>
+      <nav aria-label="Primary">
+        <ul class="bar__links">
+          <li><a href="#work">Timeline</a></li>
+          <li><a href="#how">How I build</a></li>
+          <li><a href="Kamal_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: Ledge. The name set as a specimen, with its guides. -->
+    <section class="hero">
+      <div class="container">
+        <figure class="specimen" aria-labelledby="name">
+          <h1 id="name" class="specimen__name">Kamalakar Rao</h1>
+        </figure>
+        <div class="hero__foot">
+          <p class="lead">Backend developer. I build Python backends and AI agents that stay up.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#work">See the timeline</a>
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/kamalakar-rao" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The timeline: Index by year -->
+    <section class="work" id="work" aria-labelledby="work-h">
+      <div class="container">
+        <h2 id="work-h">What I’ve built, year by year</h2>
+
+        <div class="year">
+          <p class="year__num" aria-hidden="true">2026</p>
+          <ol class="entries" aria-label="2026">
+            <li class="entry entry--lead">
+              <p class="entry__when"><time datetime="2026-12">December</time></p>
+              <div class="entry__body">
+                <h3>CCAR-F Study Path</h3>
+                <p>A free study site for the Claude Certified Architect exam.</p>
+                <p class="entry__go"><a href="https://kamalakarrao.github.io/ccarf/">Open it</a></p>
+                <figure class="shot">
+                  <img src="images/ccarf-study-path.jpg" width="1600" height="1000" alt="The CCAR-F Study Path home page, with a fader for each exam domain" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-12-16">December</time></p>
+              <div class="entry__body">
+                <h3>Claude Certified Architect, Foundations</h3>
+                <p>Anthropic’s certification for building with Claude.</p>
+                <p class="entry__go"><a href="https://www.credly.com/badges/59cebc90-940c-4785-882f-3415a0146eb9" target="_blank" rel="noopener">Credential</a></p>
+                <figure class="shot shot--cert">
+                  <img src="images/claude-certificate.jpg" width="1280" height="990" alt="Certificate: Claude Certified Architect, Foundations, issued to Sambaraju Kamalakar Rao on 16 December 2026" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-11-15">November</time></p>
+              <div class="entry__body">
+                <h3>Echo: an AI agent that calls you</h3>
+                <p>Pick a sample agent, type your number, and it phones you.</p>
+                <figure class="shot shot--wide">
+                  <img src="images/echo.jpg" width="1600" height="880" alt="Echo: meet your agent on a call, beside a sample booking call" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-10-25">October</time></p>
+              <div class="entry__body">
+                <h3>Ambient learning on my TV</h3>
+                <p>An idle TV now shows one card from what I’m learning.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7520029174053466112/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/tv.jpg" width="1280" height="960" alt="My TV showing a learning card about small language models" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-10-20">October</time></p>
+              <div class="entry__body">
+                <h3>Four AI agents on my Mac</h3>
+                <p>One agent coordinates; three each own a job.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7518311641822892033/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/paperclip.jpg" width="1280" height="690" alt="The Paperclip dashboard with a main agent and three specialist agents" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-10-20">October</time></p>
+              <div class="entry__body">
+                <h3>Wizard Chess</h3>
+                <p>Send a friend a code and play in a torch-lit 3D room.</p>
+                <figure class="shot">
+                  <img src="images/wizard-chess.jpg" width="1600" height="1000" alt="The Wizard Chess lobby over a 3D marble board" loading="lazy" style="object-position: 50% 30%">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-10-10">October</time></p>
+              <div class="entry__body">
+                <h3>OpenDots: a home for AI agents</h3>
+                <p>One agent runs Saffron Crumb, a pretend bakery, and keeps its site up to date.</p>
+                <figure class="shot">
+                  <img src="images/opendots-bakery.jpg" width="1600" height="1000" alt="Saffron Crumb, a pretend bakery site an agent keeps up to date" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-09-19">September</time></p>
+              <div class="entry__body">
+                <h3>Inspecta</h3>
+                <p>Point a camera at a car and it guides the inspection over live video.</p>
+                <figure class="shot">
+                  <img src="images/inspecta.jpg" width="1600" height="1000" alt="An example Inspecta screen: a live guide walking through a vehicle inspection checklist" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-06-27">June</time></p>
+              <div class="entry__body">
+                <h3>A portfolio you could drive through</h3>
+                <p>A 3D Drive Mode for this site, built with Claude Code.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7476502509369540608/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/drive.jpg" width="360" height="640" alt="My previous portfolio on a phone" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-06-21">June</time></p>
+              <div class="entry__body">
+                <h3>A voice agent that calls you back</h3>
+                <p>It calls back in Telugu or English and saves the lead.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7474327161240195073/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/phone.jpg" width="360" height="640" alt="Me at my desk, recording the voice agent demo" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-05-24">May</time></p>
+              <div class="entry__body">
+                <h3>A smarter RC car, in 24 hours</h3>
+                <p>A Raspberry Pi in a toy car. The AI part didn’t happen.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7464328225372999680/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/rc.jpg" width="430" height="720" alt="The RC car with a Raspberry Pi and wires on board" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-05-16">May</time></p>
+              <div class="entry__body">
+                <h3>A fully open-source voice agent</h3>
+                <p>Whisper, Gemma 4 and Kokoro, replying in under two seconds.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7461458710150754304/" target="_blank" rel="noopener">LinkedIn post</a></p>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-04-26">April</time></p>
+              <div class="entry__body">
+                <h3>An agent on Gemini Enterprise, built by Claude</h3>
+                <p>Claude read the docs and built the agent and its sub-agents.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7454022257271758848/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/gemini.jpg" width="708" height="360" alt="Google Cloud agent builder with Claude building the agent" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-04-12">April</time></p>
+              <div class="entry__body">
+                <h3>Claude with the Anthropic API</h3>
+                <p>Anthropic’s course on building with the API.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7448946177963712512/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/api.jpg" width="1280" height="989" alt="Certificate of completion: Claude with the Anthropic API" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-04-05">April</time></p>
+              <div class="entry__body">
+                <h3>A photo cleaner that never leaves the phone</h3>
+                <p>Gemma flags clutter on the phone; nothing leaves the device.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/posts/kamalakar-rao_ai-buildinpublic-genai-activity-7446627085298860032-v99W" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/photo-cleaner.jpg" width="1280" height="1500" alt="The Photo Cleaner app scanning a library of 4,950 photos" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-02-21">February</time></p>
+              <div class="entry__body">
+                <h3>Point a camera, fill a cart</h3>
+                <p>Showed an agent a power bank; it added one to my cart.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7430898128763043840/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/cart.jpg" width="640" height="360" alt="Holding a phone up to a power bank so the agent can find it" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-02-15">February</time></p>
+              <div class="entry__body">
+                <h3>A Raspberry Pi that orders groceries</h3>
+                <p>Slack messages become a Swiggy cart. My Slack support shipped in Nanobot.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7428761228321337345/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/pi-groceries.jpg" width="1280" height="1450" alt="A Slack thread where Nanobot prices the ingredients for upma" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-01-31">January</time></p>
+              <div class="entry__body">
+                <h3>NVIDIA PersonaPlex on a GPU</h3>
+                <p>NVIDIA’s open voice model on RunPod, replying in about 170 ms.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/posts/kamalakar-rao_i-recently-deployed-nvidias-open-source-activity-7423275135194845184-FkhD" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/personaplex.jpg" width="360" height="202" alt="Talking to PersonaPlex, with its prompt settings beside me" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2026-01-26">January</time></p>
+              <div class="entry__body">
+                <h3>Automations and coding agents over Slack</h3>
+                <p>An n8n course, then workflows wired into this portfolio.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7421530033523159041/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/n8n.jpg" width="360" height="640" alt="My earlier portfolio on a phone, with its AI agent button" loading="lazy">
+                </figure>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="year">
+          <p class="year__num" aria-hidden="true">2025</p>
+          <ol class="entries" aria-label="2025">
+            <li class="entry">
+              <p class="entry__when"><time datetime="2025-06-29">June</time></p>
+              <div class="entry__body">
+                <h3>What is my dog doing?</h3>
+                <p>A Jetson Nano camera tells me what Bhairav is up to.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7345142841406312448/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post post--tall">
+                  <img src="images/posts/pet-assistant.jpg" width="1280" height="1700" alt="The Pet AI Assistant app, with capture and history" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2025-05-20">May</time></p>
+              <div class="entry__body">
+                <h3>A portfolio you can talk to</h3>
+                <p>Ask about my work by voice. Built on Google ADK.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7330655003159748608/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/adk.jpg" width="640" height="360" alt="My earlier portfolio on a laptop, with the voice agent button" loading="lazy">
+                </figure>
+              </div>
+            </li>
+            <li class="entry">
+              <p class="entry__when"><time datetime="2025-02-17">February</time></p>
+              <div class="entry__body">
+                <h3>Google Cloud Professional Cloud Architect</h3>
+                <p>Certified in designing systems on Google Cloud.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7297268392019795968/" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="post">
+                  <img src="images/posts/pca.jpg" width="1280" height="989" alt="Google Cloud Professional Cloud Architect certificate" loading="lazy">
+                </figure>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="year">
+          <p class="year__num" aria-hidden="true">2023</p>
+          <ol class="entries" aria-label="2023">
+            <li class="entry entry--lead">
+              <p class="entry__when"><time datetime="2023-08-13">August</time></p>
+              <div class="entry__body">
+                <h3>A mirror that talks back</h3>
+                <p>Whisper and ChatGPT behind a mirror, answering out loud.</p>
+                <p class="entry__go"><a href="https://www.linkedin.com/posts/kamalakar-rao_weekendproject-smartmirror-innovationatitsbest-activity-7096556619689312256-9IkZ" target="_blank" rel="noopener">LinkedIn post</a></p>
+                <figure class="shot shot--photo" data-slot="mirror" data-alt="The smart mirror in use, showing the time and holidays over a reflection">
+                  <img src="images/smart-mirror.jpg" width="1400" height="655" alt="The smart mirror showing the time, holidays and news over my reflection" loading="lazy">
+                </figure>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="year">
+          <p class="year__num" aria-hidden="true">2020</p>
+          <ol class="entries" aria-label="2020">
+            <li class="entry">
+              <p class="entry__when"><time datetime="2020-03-07">March</time></p>
+              <div class="entry__body">
+                <h3>Flying a drone with Google Home</h3>
+                <p>A Tello drone that flies on voice commands.</p>
+                <p class="entry__go"><a href="https://medium.com/@kamalakar.sambaraj/tello-drone-meets-google-home-part-1-df37a62c63e6" target="_blank" rel="noopener">Medium post</a></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I build: the ink band -->
+    <section class="how" id="how" aria-labelledby="how-h">
+      <div class="container how__grid">
+        <div>
+          <h2 id="how-h">How I build with AI</h2>
+          <p class="how__lead">Eight years of backends and over 60 chatbots shipped. These days, most of it with Claude Code.</p>
+        </div>
+        <ol class="how__list">
+          <li><h3>Spec first, then grilled</h3><p>I lock the design and stress-test it before any code, so the agent builds the right thing.</p></li>
+          <li><h3>Small agentic loops</h3><p>Build, run, refine, and ship in small, reviewed commits.</p></li>
+          <li><h3>Verified, not vibes</h3><p>I check the agent’s work against the spec instead of trusting it.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container">
+      <p class="foot__line">Still building.</p>
+      <ul class="foot__links">
+        <li><a href="https://www.linkedin.com/in/kamalakar-rao" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/kamalakarrao" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://medium.com/@kamalakar.sambaraj" target="_blank" rel="noopener">Medium</a></li>
+        <li><a href="Kamal_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
